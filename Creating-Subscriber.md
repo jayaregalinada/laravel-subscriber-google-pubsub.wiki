@@ -4,6 +4,13 @@
 You may add Subscriber class in any location you wanted, however, for consistency, I suggest to add it on `app/Subscribers` directory. 
 
 ```php
+class YourSubscriberClass {
+	public function handle(Message $message)
+	{
+		// Your actions here
+	}
+}
+```
 
 ### Create a ServiceProvider
 Create and extend the `Jag\Subscriber\GooglePubSub\Providers\SubscriberServiceProvider` to provide an easy way to add your subscriptions. Same as [Events](https://laravel.com/docs/7.x/events#registering-events-and-listeners), the `listen` property contains an array of all subscription name (keys) and their Subscriber (values).
